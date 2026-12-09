@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-08T21:29:28",
-  "description": "Dev build for Waze 5.29.0.0 and 5.28.4.900. Map theme: the palette hook now runs in every build and reads the panel's pick, so a theme change reaches the map even when the APK was built with a baked theme; both skin sets are painted.",
-  "download_url": "https://github.com/Forsigh/waze-patches/releases/download/v0.30.75-dev.28/patches-0.30.75-dev.28.mpp",
+  "created_at": "2026-12-09T10:15:30",
+  "description": "Dev build for Waze 5.29.0.0 and 5.28.4.900: dev.28 plus pull request #41 (Forsigh Patches entry in Settings, map theme ANR fix, panel keep-alive, direction-aware speed-camera alerts).",
+  "download_url": "https://github.com/Raitofod/waze-patches/releases/download/v0.30.75-dev.28.1/patches-0.30.75-dev.28.1.mpp",
   "signature_download_url": "",
-  "version": "0.30.75-dev.28",
-  "page_url": "https://github.com/Forsigh/waze-patches/releases/tag/v0.30.75-dev.28"
+  "version": "0.30.75-dev.28.1",
+  "page_url": "https://github.com/Raitofod/waze-patches/releases/tag/v0.30.75-dev.28.1"
 }
